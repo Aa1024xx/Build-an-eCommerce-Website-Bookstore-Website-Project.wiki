@@ -32,4 +32,4 @@
 
 #### Configure Dependencies in Maven ####
  + Hibernate Core:
-     - [hibernate-core](https://search.maven.org/artifact/org.hibernate/hibernate-core/6.0.0.Alpha4/pom)
+     - [hibernate-core](https://search.maven.org/artifact/org.hibernate/hibernate-core/5.4.12.Final/jar)
