@@ -31,6 +31,6 @@ Run the script<br/>
 
 ### Alter Tables in MySQL Workbench ###
 To set PK, UQ and AI<br/>
-> PK: Primary Key;
-> UQ: Unique;
-> AI: Automatic Increment
+> PK: Primary Key;<br/>
+> UQ: Unique;<br/>
+> AI: Automatic Increment<br/>
