@@ -30,3 +30,7 @@ Run the script<br/>
 </pre> 
 
 ### Alter Tables in MySQL Workbench ###
+To set PK, UQ and AI<br/>
+> PK: Primary Key;
+> UQ: Unique;
+> AI: Automatic Increment
