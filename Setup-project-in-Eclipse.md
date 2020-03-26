@@ -71,3 +71,7 @@
      - CSS --> Cascading Style Sheet files
  + INF:
      - web.xml --> application configuration
+
+#### Add Tomcat Server in Eclipse ####
+ + Add Tomcat Server
+ + Start & Stop Server
