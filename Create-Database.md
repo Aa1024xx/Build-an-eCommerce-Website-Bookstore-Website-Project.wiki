@@ -7,10 +7,10 @@
   Use MySQL Workbench's Table Design feature<br/>
 
 ### Create Schema 'bookstoredb' ###
-open MySQL Command Line Client</br>
-Connect to the server</br>
-Type: create database 'bookstoredb'</br>
-Use some commands:</br>
- + show databases</br>
- + connect <schema></br>
- + show tables</br>
+open MySQL Command Line Client<br/>
+Connect to the server<br/>
+Type: create database 'bookstoredb'<br/>
+Use some commands:<br/>
+ + show databases<br/>
+ + connect <schema><br/>
+ + show tables<br/>
