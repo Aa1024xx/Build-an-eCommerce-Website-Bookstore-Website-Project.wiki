@@ -17,3 +17,7 @@ Use some commands:<br/>
 
 
 ### Create Table 'Category' by Running Script in MySQL Workbench ###
+Open MySQL Workbench<br/>
+Connect to the server<br/>
+Open a new Query tab<br/>
+Run the script<br/>
