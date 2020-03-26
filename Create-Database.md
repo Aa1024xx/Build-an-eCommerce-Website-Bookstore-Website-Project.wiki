@@ -14,3 +14,6 @@ Use some commands:<br/>
  + show databases<br/>
  + connect <schema><br/>
  + show tables<br/>
+
+
+### Create Table 'Category' by Running Script in MySQL Workbench ###
