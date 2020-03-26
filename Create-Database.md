@@ -22,5 +22,9 @@ Open a new Query tab<br/>
 Run the script<br/>
 
 <pre name = "code" >
-   test
+   use bookstoredb;
+   CREATE TABLE `category`(
+   `category_id` int(11) NOT NULL,
+   `name` varchar(30) NOT NULL
+   )
 </pre> 
