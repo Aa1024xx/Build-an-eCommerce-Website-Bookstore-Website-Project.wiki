@@ -105,3 +105,7 @@ To set PK, UQ and AI<br/>
 > PK: Primary Key <br/>
 > UQ: Unique <br/>
 > AI: Automatic Increment<br/>
+
+### Create the rest tables using MySQL Workbench ###
+> Alter table <br/>
+> Foreign Key <br/>
