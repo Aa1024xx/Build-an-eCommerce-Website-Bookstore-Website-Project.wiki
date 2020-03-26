@@ -1,18 +1,14 @@
-### To use tomcat ###
-1. open the terminal</br>
-2. input **sudo chmod 755 /Library/Tomcat/bin/*.sh** enter your passport, and activate tomcat</br>
-3. input **cd /Library/Tomcat/bin/** get into /bin</br>
-4. input **sudo sh startup.sh** and the terminal will show:</br>
-*Using CATALINA_BASE:   /Library/Tomcat
+### To Use Tomcat ###
+1. Open the terminal</br>
+2. Input **sudo chmod 755 /Library/Tomcat/bin/*.sh** </br>enter your passport, and activate tomcat</br>
+3. Input **cd /Library/Tomcat/bin/** </br>get into /bin</br>
+4. Input **sudo sh startup.sh** </br>
+### To Close Tomcat ###
+1. Input **cd /Library/Tomcat/bin**</br>
+2. Input **sudo chmod 755 /Library/Tomcat/bin/*.sh**</br>
+3. Input **sudo sh shutdown.sh**</br>
+### To Check Tomcat Version ###
+Input **sh /Library/Tomcat/bin/catalina.sh version**</br>
 
-Using CATALINA_HOME:   /Library/Tomcat
-
-Using CATALINA_TMPDIR: /Library/Tomcat/temp
-
-Using JRE_HOME:        /Library/Java/JavaVirtualMachines/jdk1.8.0_101.jdk/Contents/Home
-
-Using CLASSPATH:       /Library/Tomcat/bin/bootstrap.jar:/Library/Tomcat/bin/tomcat-juli.jar
-
-Tomcat started.*
 
 
