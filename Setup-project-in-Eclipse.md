@@ -69,3 +69,5 @@
      - images 
      - js 
      - CSS --> Cascading Style Sheet files
+ + INF:
+     - web.xml --> application configuration
