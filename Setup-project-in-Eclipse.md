@@ -52,7 +52,7 @@
  + Top level package:
      - com.bookstore
  + Sub packages:
-     - com.bookstore.entity
+     - com.bookstore.entity --> classes / model classes
      - com.bookstore.dao
      - com.bookstore.service
      - com.bookstore.controller
@@ -60,3 +60,12 @@
      - com.bookstore.controller.admin
  + Frontend's controller base package:
      - com.boolstore.controller.frontend
+
+#### Create Directory Structure in WebContent ####
+ + WebContent:
+     - admin --> backend
+     - frontend 
+     - error --> JSP files that display error message
+     - images 
+     - js 
+     - CSS --> Cascading Style Sheet files
