@@ -29,3 +29,7 @@
  + test: the dependency is not required for normal use of the application, and is only available for the test compilation and execution phases<br/>
  + system: similar to provided scope, but the JAR file has to be provided explicitly<br/>
 > [Maven central repository](https://search.maven.org)<br/>
+
+#### Configure Dependencies in Maven ####
+ + Hibernate Core:
+     - [hibernate-core](https://search.maven.org/artifact/org.hibernate/hibernate-core/6.0.0.Alpha4/pom)
