@@ -18,7 +18,6 @@
 > Maven is a build automation tool<br/>
 > Project object model: pom.xml<br/>
 > Dependency:<br/>
-
  + groupId: the domain name of the JAR provider<br/>
  + artifactId: the name of the JAR file without version<br/>
  + version: the version of the JAR file<br/>
