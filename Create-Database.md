@@ -28,3 +28,5 @@ Run the script<br/>
    `name` varchar(30) NOT NULL
    )
 </pre> 
+
+### Alter Tables in MySQL Workbench ###
