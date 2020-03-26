@@ -33,3 +33,30 @@
 #### Configure Dependencies in Maven ####
  + Hibernate Core:
      - [hibernate-core](https://search.maven.org/artifact/org.hibernate/hibernate-core/5.4.12.Final/jar)
+     - scope:compile
+ + MySQL Connector Java:
+     - [mysql-connector-java](https://search.maven.org/artifact/mysql/mysql-connector-java/8.0.19/jar)
+     - scope:runtime
+ + Java Servlet API:
+     - [javax.servlet-api](https://search.maven.org/artifact/javax.servlet/javax.servlet-api/3.0.1/jar)
+     - scope:provided
+ + JSP API:
+     - [javax.servlet.jsp-api](https://search.maven.org/artifact/javax.servlet/jsp-api/2.0/jar)
+     - scope:provided
+ + JSTL:
+     - [jstl](https://search.maven.org/artifact/jstl/jstl/1.2/jar)
+     - scope:compile
+ + Check Java Version 1.8
+
+#### Create Java Packages ####
+ + Top level package:
+     - com.bookstore
+ + Sub packages:
+     - com.bookstore.entity
+     - com.bookstore.dao
+     - com.bookstore.service
+     - com.bookstore.controller
+ + Admin's controller base package:
+     - com.bookstore.controller.admin
+ + Frontend's controller base package:
+     - com.boolstore.controller.frontend
