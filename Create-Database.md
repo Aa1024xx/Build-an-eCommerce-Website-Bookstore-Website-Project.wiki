@@ -13,11 +13,14 @@ Type: create database 'bookstoredb'<br/>
 Use some commands:<br/>
  + show databases<br/>
  + connect <schema><br/>
- + show tables<br/>
-
+ + show tables<br/> 
 
 ### Create Table 'Category' by Running Script in MySQL Workbench ###
 Open MySQL Workbench<br/>
 Connect to the server<br/>
 Open a new Query tab<br/>
 Run the script<br/>
+
+<pre name = "code" >
+   test
+</pre> 
