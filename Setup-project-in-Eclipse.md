@@ -75,3 +75,9 @@
 #### Add Tomcat Server in Eclipse ####
  + Add Tomcat Server
  + Start & Stop Server
+
+#### Create Home Page ####
+ + Create index.jsp
+ + Start server
+ + Test index.jsp
+ + Stop server
