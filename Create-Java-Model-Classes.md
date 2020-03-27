@@ -119,6 +119,13 @@ public class UsersTest {
 }
 </pre>
 
+### Generate Code for Model Classes ###
+> Install Hibernate tools in Eclipse<br/>
+> Generate code for model classes<br/>
+> Test a generated model class<br/>
+
+
+
 [Hibernate Home Page](http://hibernate.org)<br/>
 [Java Persistence API Javadoc](https://docs.oracle.com/javaee/7/api/javax/persistence/package-summary.html)<br/>
 [Java Hibernate JPA Annotations Tutorial](https://www.codejava.net/frameworks/hibernate/java-hibernate-jpa-annotations-tutorial-for-beginners)<br/>
