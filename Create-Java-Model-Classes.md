@@ -86,6 +86,39 @@ The diagram:<br/>
  + Close the EntityManagerFactory
  + Verify Result using MySQL Command Line Client
 
+<pre name = "code">
+import javax.persistence.Persistence;
+
+import com.bookstore.entity.Users;
+
+import javax.persistence.EntityManagerFactory;
+import javax.persistence.EntityManager;
+
+public class UsersTest {
+
+	public static void main(String[] args) {
+		Users user1 = new Users();
+		user1.setEmail("xun@codejava.net");
+		user1.setFullName("xun xia");
+		user1.setPassword("helloworld");
+		
+		EntityManagerFactory entityManagerFactory = Persistence.createEntityManagerFactory("BookstoreWebsite");
+		EntityManager entityManager = entityManagerFactory.createEntityManager();
+		
+		entityManager.getTransaction().begin();
+		
+		entityManager.persist(user1);
+		
+		entityManager.getTransaction().commit();
+		entityManager.close();
+		entityManagerFactory.close();
+		
+		System.out.println("A users object was persisted");
+	}
+
+}
+</pre>
+
 [Hibernate Home Page](http://hibernate.org)<br/>
 [Java Persistence API Javadoc](https://docs.oracle.com/javaee/7/api/javax/persistence/package-summary.html)<br/>
 [Java Hibernate JPA Annotations Tutorial](https://www.codejava.net/frameworks/hibernate/java-hibernate-jpa-annotations-tutorial-for-beginners)<br/>
