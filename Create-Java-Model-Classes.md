@@ -47,6 +47,14 @@ The diagram:<br/>
 The diagram:<br/>
 ![Model Class Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/Model%20Class%20Diagram.png)<br/>
 
+#### JPA's Annotations ####
+ + @Entity
+ + @Table
+ + @Column
+ + @Id
+ + @GeneratedValue
+     - [reference](https://blog.csdn.net/sswqzx/article/details/84337921)
+
 [Hibernate Home Page](http://hibernate.org)<br/>
 [Java Persistence API Javadoc](https://docs.oracle.com/javaee/7/api/javax/persistence/package-summary.html)<br/>
 [Java Hibernate JPA Annotations Tutorial](https://www.codejava.net/frameworks/hibernate/java-hibernate-jpa-annotations-tutorial-for-beginners)<br/>
