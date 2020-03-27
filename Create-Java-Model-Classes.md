@@ -32,10 +32,20 @@
 
 
 ### Mapping a Model Class Manually ###
-
+> Entity Relationship Diagram<br/>
+> Model Class Diagram<br/>
+> Create a POJO class<br/>
+> Using JPA annotations<br/>
+> Create JPA config file<br/>
+> Code a test program
 
 #### Entity Relationship Diagram ####
+The diagram:<br/>
+![Entity Relationship Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/Entity%20Relationship%20Diagram.png)<br/>
 
+#### Model Class Diagram ####
+The diagram:<br/>
+![Model Class Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/Model%20Class%20Diagram.png)<br/>
 
 [Hibernate Home Page](http://hibernate.org)<br/>
 [Java Persistence API Javadoc](https://docs.oracle.com/javaee/7/api/javax/persistence/package-summary.html)<br/>
