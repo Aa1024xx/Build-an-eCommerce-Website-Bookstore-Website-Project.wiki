@@ -51,7 +51,9 @@ The diagram:<br/>
  + @Entity
  + @Table
  + @Column
+     - [reference](https://blog.csdn.net/qq_16769857/article/details/80347459)
  + @Id
+     - [reference](https://www.cnblogs.com/xuwenjin/p/8830850.html)
  + @GeneratedValue
      - [reference](https://blog.csdn.net/sswqzx/article/details/84337921)
 
