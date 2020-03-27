@@ -56,6 +56,35 @@ The diagram:<br/>
      - [reference](https://www.cnblogs.com/xuwenjin/p/8830850.html)
  + @GeneratedValue
      - [reference](https://blog.csdn.net/sswqzx/article/details/84337921)
+#### JPA's Configuration File ####
+ + Create persistence.xml under META-INF in the source folder
+ + Persistence Unit Name: BookstoreWebsite
+ + Database Connection Properties:
+     - JDBC URL
+     - User
+     - Password
+     - IDBC Driver
+
+#### Write a Test Program ####
+##### EntityManger and EntityManagerFactory #####
+ + EntityManager:
+     - Is used to interact with the persistence context (the database)
+     - A persistence context is a set of entity instances (objects of the model classes)
+     - Manage entity instances and their lifecycle
+     - Create, Remove, Find, Query Entities
+ + EntityManagerFactory:
+     - Creates an EntityManager
+     - Associates with a persistence-unit
+
+##### Code a Test Program #####
+ + Create an EntityMangerFactory
+ + Create an EntityManager
+ + Begin a transaction
+ + Persist a Users object
+ + Commit the transaction
+ + Close the EntityManager
+ + Close the EntityManagerFactory
+ + Verify Result using MySQL Command Line Client
 
 [Hibernate Home Page](http://hibernate.org)<br/>
 [Java Persistence API Javadoc](https://docs.oracle.com/javaee/7/api/javax/persistence/package-summary.html)<br/>
