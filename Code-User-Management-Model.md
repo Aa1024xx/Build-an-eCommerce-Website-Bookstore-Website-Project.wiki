@@ -1,10 +1,10 @@
 ## Code User Management Model ##
 ### Task List: ###
-1. Code UserDAO + Unit tests
-2. Implement List Users feature
-3. Implement Create Users feature
-4. Implement Edit Users feature
-5. Implement Delete Users feature
+1. Code UserDAO + Unit tests<br/>
+2. Implement List Users feature<br/>
+3. Implement Create Users feature<br/>
+4. Implement Edit Users feature<br/>
+5. Implement Delete Users feature<br/>
 
 #### List Users feature ####
 > Understand requirement and design for user management module
