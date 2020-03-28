@@ -28,3 +28,5 @@ public interface GenericDAO<T> {
 	
 }
 </pre> 
+
+#### Code JpaDAO class ####
