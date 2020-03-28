@@ -120,3 +120,10 @@ public class UserDAO extends JpaDAO<Users> implements GenericDAO<Users> {
  + Unit testing is important in Test Driven Development
  + All IDEs and build tools include support for JUnit
  + JUnit is the default testing library in Eclipse
+ + Assertion methods in JUnit
+     - assertEquals(expectedValue, actualValue)
+     - assertNotEquals(unexpectedValue, actualValue)
+     - assertFalse(condition)
+     - assertTrue(condition) 
+     - assertNull(object)
+     - assertNotNull(object)
