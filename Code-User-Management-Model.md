@@ -5,3 +5,19 @@
 3. Implement Create Users feature
 4. Implement Edit Users feature
 5. Implement Delete Users feature
+
+#### List Users feature ####
+> Understand requirement and design for user management module
+> Update User DAO class
+> Understand JPA Query and Named Query
+> Implement list user feature
+
+##### Requirement and Design for User Management Module #####
+ + User Management Use Cases<br/>
+![User Management Use Cases](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/User%20Management%20Use%20Cases.png)<br/>
++ Database Design - Table users<br/>
+![Table users](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/database%20design-table%20users.png)<br/>
++ Class Diagram<br/>
+![Class Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/class%20diagram.png)<br/>
+
+##### Update User DAO class #####
