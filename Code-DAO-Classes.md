@@ -114,3 +114,9 @@ public class UserDAO extends JpaDAO<Users> implements GenericDAO<Users> {
 </pre> 
 
 #### Introduction to JUnit ####
+[JUnit HomePage](https://junit.org/junit5/)<br/>
+[JUnit Tutorial for beginner with Eclipse](https://www.codejava.net/testing/junit-tutorial-for-beginner-with-eclipse)<br/>
+ + JUnit is one of the most popular unit testing framework for Java development
+ + Unit testing is important in Test Driven Development
+ + All IDEs and build tools include support for JUnit
+ + JUnit is the default testing library in Eclipse
