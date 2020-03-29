@@ -56,3 +56,18 @@
      - Listing Page: <Entity>_list.jsp
 
 [JSTL core](https://docs.oracle.com/javaee/5/jstl/1.1/docs/tlddocs/c/tld-summary.html)
+
+##### implement Create Users feature #####
+ + Code User From Page (JSP)
+ + Validate Input in User Form (Javascript)
+ + Code Servlet Class (CreateUserServlet)
+ + Update UserServices Class
+ + Code Message Page (JSP)
+
+ + User Form Page
+ ![User Form Page](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/user%20form%20page.png)<br/>
+ + Activity Diagram: Create User
+ ![Activity Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/activity%20diagram.png)<br/>
+ + Sequence Diagram: Create User
+ ![Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/sequence%20diagram.png)<br/>
+
