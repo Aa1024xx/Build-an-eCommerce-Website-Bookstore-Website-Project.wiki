@@ -54,3 +54,5 @@
 
  + JSP Name Convention
      - Listing Page: <Entity>_list.jsp
+
+[JSTL core](https://docs.oracle.com/javaee/5/jstl/1.1/docs/tlddocs/c/tld-summary.html)
