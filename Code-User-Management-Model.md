@@ -45,3 +45,12 @@
      - DAO Classes: <Entity>DAO
      - Service Classes: <Entity>Services
      - Serlet Classes: <Action><Entity>Servlet
+
+ + URL Mapping Convention
+     - Homepage(frontend): http://localhost:8080/bookstore/
+     - Backend: http://localhost:8080/bookstore/admin
+     - Listing Page: /list_<entity>
+     - New Page: /new_<entity>; /<entity>_form.jsp
+
+ + JSP Name Convention
+     - Listing Page: <Entity>_list.jsp
