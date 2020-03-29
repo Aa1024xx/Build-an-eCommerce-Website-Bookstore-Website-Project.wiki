@@ -21,3 +21,27 @@
 ![Class Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/class%20diagram.png)<br/>
 
 ##### Update User DAO class #####
+
+
+##### JPA Query & Name Query #####
+ + JPA Query
+     - A query that returns a single result
+     - A query that returns a collection
+ + JPA Named Query
+     - Users.findAll
+
+##### implement List Users feature #####
+ + Code ListUsersServlet
+ + Code UserService
+ + Code Users List Page(HTML + JSTL)
+
+ + List Users Sequence Diagram
+![List Users Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/List%20Users%20Sequence%20Diagram.png)<br/>
+
+ + Users List Page
+![Users List Page](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/Users%20List%20Page.png)<br/>
+
+ + Java Class Name Convention 
+     - DAO Classes: <Entity>DAO
+     - Service Classes: <Entity>Services
+     - Serlet Classes: <Action><Entity>Servlet
