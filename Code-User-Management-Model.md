@@ -71,3 +71,18 @@
  + Sequence Diagram: Create User
  ![Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/sequence%20diagram.png)<br/>
 
+##### implement Edit Users feature #####
+ + Create EditUserServlet Class 
+ + Update User Form Page (JSP)
+ + Create UpdateUserServlet
+ + Update UserServices Class
+
+ + Edit User Form Design<br/>
+![Edit User Form Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/Edit%20User%20Form%20Design.png)<br/>
+ + Activity Diagram: Update User 
+![Activity Diagram: Update User](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/Update%20User%20Activity%20Diagram.png)<br/>
+ + Edit User Sequence Diagram
+![Edit User Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/Edit%20User%20Sequence%20Diagram.png)<br/>
+ + Update User Sequence Diagram
+![Update User Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/Update%20User%20Sequence%20Diagram.png)<br/>
+
