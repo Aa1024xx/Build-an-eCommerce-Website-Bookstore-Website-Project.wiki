@@ -86,3 +86,8 @@
  + Update User Sequence Diagram
 ![Update User Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/user%20management%20model/Update%20User%20Sequence%20Diagram.png)<br/>
 
+##### implement Delete Users feature #####
+ + Show Delete Confirmation Dialog
+ + Create DeleteUserServlet
+ + Update UserServices Class
+
