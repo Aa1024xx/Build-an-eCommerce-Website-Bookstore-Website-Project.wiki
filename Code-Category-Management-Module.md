@@ -16,3 +16,18 @@
  + Category DAO Class Diagram
 ![Category DAO Class Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/category%20DAO%20class%20diagram.png)<br/>
 
+#### Implement List Categories Feature ####
+ + Code ListCategoryServlet
+ + Code CategoryServices
+ + Code Category List Page (HTML + JSTL)
+![List Category Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/List%20Category%20Sequence%20Diagram.png)<br/>
+![Category List Page](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Category%20List%20Page.png)<br/>
+
+#### Implement Create Categories Feature ####
+ + Code Category Form Page (JSP)
+ + Validate Form's Input (Javascript)
+ + Code CreateCategoryServlet Class
+ + Update CategoryServices Class
+![Category Form Page](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Category%20Form%20Page.png)<br/>
+![Activity Diagram: Create Category](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Create%20Category%20activity%20diagram.png)<br/>
+![Sequence Diagram: Create Category](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Create%20Category%20sequence%20diagram.png)<br/>
