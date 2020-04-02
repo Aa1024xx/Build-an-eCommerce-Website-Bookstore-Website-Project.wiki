@@ -3,7 +3,7 @@
 2. Create a CSS file
 3. Update JSP files
 4. Set Rules for:
-      - Hyperlinks
+   - Hyperlinks
       - Headings
       - Table
       - Form Fields & Buttons
