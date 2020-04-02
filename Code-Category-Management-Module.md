@@ -66,3 +66,6 @@
  + Sequence Diagram: Delete Category
  ![Sequence Diagram: Delete Category](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Delete%20Category%20Sequence%20Diagram.png)<br/>
 
+#### Update Website's Home Page ####
+ + Update HomeServlet Class to Retrieve a List of Categories
+ + Update Header JSP to Display Categories in Menu
