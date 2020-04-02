@@ -38,3 +38,19 @@
 ![Activity Diagram: Create Category](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Create%20Category%20activity%20diagram.png)<br/>
  + Sequence Diagram: Create Category<br/>
 ![Sequence Diagram: Create Category](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Create%20Category%20sequence%20diagram.png)<br/>
+
+#### Implement Edit Categories Feature ####
+ + Create EditCategoryServlet Class
+ + Update Category Form Page (JSP)
+ + Create UpdateCategoryServlet Class
+ + Update CategoryServices Class
+
+ + Edit Category Form Design<br/>
+ ![Edit Category Form Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Category%20Form%20in%20Edit%20Mode.png)<br/>
+ + Update Category Activity Diagram<br/>
+ ![Update Category Activity Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Update%20Category%20Activity%20Diagram.png)<br/>
+ + Edit Category Sequence Diagram<br/>
+ ![Edit Category Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Edit%20Category%20Sequence%20Diagram.png)<br/>
+ + Update Category Sequence Diagram<br/>
+ ![Update Category Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Update%20Category%20Sequence%20Diagram.png)<br/>
+
