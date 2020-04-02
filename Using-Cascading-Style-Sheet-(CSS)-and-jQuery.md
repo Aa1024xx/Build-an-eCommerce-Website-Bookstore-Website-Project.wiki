@@ -9,3 +9,6 @@
   - Form Fields & Buttons
   - Text
      
+### Start Using jQuery for the Project ###
+[jQuery Home Page](https://jquery.com)<br/>
+[jQuery Validation Plugin Home Page](https://jqueryvalidation.org)<br/>
