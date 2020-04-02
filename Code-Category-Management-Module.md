@@ -54,3 +54,15 @@
  + Update Category Sequence Diagram<br/>
  ![Update Category Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Update%20Category%20Sequence%20Diagram.png)<br/>
 
+#### Implement Delete Categories Feature ####
+ + Show Delete Confirmation Dialog
+ + Create DeleteCategoryServlet Class
+ + Update CategoryServices Class
+
+ + Delete Category Confirmation Dialog
+ ![Delete Category Confirmation Dialog](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Delete%20Category%20Confirmation%20Dialog.png)<br/>
+ + Activity Diagram: Delete Category
+ ![Activity Diagram: Delete Category](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Delete%20Category%20Activity%20Diagram.png)<br/>
+ + Sequence Diagram: Delete Category
+ ![Sequence Diagram: Delete Category](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Delete%20Category%20Sequence%20Diagram.png)<br/>
+
