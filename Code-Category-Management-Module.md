@@ -6,7 +6,7 @@
 4. Implement Edit Category feature
 5. Implement Delete Category feature
 6. Update Website's Home Page
-
+<br/>
  + Category Management Use Case Diagram
  ![Category Management Use Case Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/category%20management%20use%20case%20diagram.png)<br/>
  + Table Category in Database
@@ -20,7 +20,7 @@
  + Code ListCategoryServlet
  + Code CategoryServices
  + Code Category List Page (HTML + JSTL)
-
+<br/>
  + List Category Sequence Diagram<br/>
 ![List Category Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/List%20Category%20Sequence%20Diagram.png)<br/>
  + Category List Page<br/>
@@ -31,7 +31,7 @@
  + Validate Form's Input (Javascript)
  + Code CreateCategoryServlet Class
  + Update CategoryServices Class
-
+<br/>
  + Category Form Page<br/>
 ![Category Form Page](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Category%20Form%20Page.png)<br/>
  + Activity Diagram: Create Category<br/>
@@ -44,7 +44,7 @@
  + Update Category Form Page (JSP)
  + Create UpdateCategoryServlet Class
  + Update CategoryServices Class
-
+<br/>
  + Edit Category Form Design<br/>
  ![Edit Category Form Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/code%20category%20management/Category%20Form%20in%20Edit%20Mode.png)<br/>
  + Update Category Activity Diagram<br/>
