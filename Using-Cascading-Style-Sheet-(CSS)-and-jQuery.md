@@ -13,5 +13,13 @@ CSS File - Style - Result(example)
  ![CSS-style](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/CSS-style.png)<br/>
 
 ### Start Using jQuery for the Project ###
-[jQuery Home Page](https://jquery.com)<br/>
-[jQuery Validation Plugin Home Page](https://jqueryvalidation.org)<br/>
+ + Download jQuery files
+ + Validate Form's Input:
+      - Update User Form Page
+      - Update Category Form Page
+ + Handle click events of Delete links:
+      - Update User List Page
+      - Update Category List Page
+ + Reference:
+      - [jQuery Home Page](https://jquery.com)<br/>
+      - [jQuery Validation Plugin Home Page](https://jqueryvalidation.org)<br/>
