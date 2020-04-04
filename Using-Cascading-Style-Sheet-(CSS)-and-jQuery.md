@@ -24,3 +24,6 @@ CSS File - Style - Result(example)
       - [jQuery Home Page](https://jquery.com)<br/>
       - [jQuery Validation Plugin Home Page](https://jqueryvalidation.org)<br/>
  + jQuery: separate HTML code from the Javascript code
+
+jQuery - Result(example)
+![jQuery-result](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/jQuery-result.png)<br/>
