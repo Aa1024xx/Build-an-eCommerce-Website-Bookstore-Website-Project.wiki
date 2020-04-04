@@ -23,3 +23,4 @@ CSS File - Style - Result(example)
  + Reference:
       - [jQuery Home Page](https://jquery.com)<br/>
       - [jQuery Validation Plugin Home Page](https://jqueryvalidation.org)<br/>
+ + jQuery: separate HTML code from the Javascript code
