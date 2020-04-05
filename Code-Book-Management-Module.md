@@ -39,3 +39,21 @@ Task List:
  + Sequence Diagram: List Book<br/>
  ![Sequence Diagram: List Book](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/List%20Book%20Sequence%20Diagram.png)<br/>
 
+### Implement Create Book feature ###
+ + Code NewBookServlet
+ + Code Book Form Page (JSP)
+ + Validate Input in Book Form (Javascript)
+ + Code CreateBookServlet
+ + Update BookServices Class
+
+ + Book Form Page<br/>
+ ![Book Form Page](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/New%20Book%20Form%20Design.png)<br/>
+ + Activity Diagram : New Book<br/>
+ ![Activity Diagram : New Book](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Display%20New%20Book%20Form%20Activity%20Diagram.png)<br/>
+ + Sequence Diagram : New Book<br/>
+ ![Sequence Diagram : New Book](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Display%20New%20Book%20Form%20Sequence%20Diagram.png)<br/>
+ + Activity Diagram: Create Book <br/>
+ ![Activity Diagram: Create Book](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Create%20Book%20Activity%20Diagram.png)<br/>
+ + Sequence Diagram: Create Book <br/>
+ ![Sequence Diagram: Create Book](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Create%20Book%20Sequence%20Diagram.png)<br/>
+
