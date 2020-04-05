@@ -27,3 +27,15 @@ Task List:
  + Use MySQL Workbench to check book's images
  + Database Design - Table book
  + Class Diagram
+
+### Implement List Books feature ###
+ + Update Admin's Header
+ + Code ListBookServlet
+ + Code BookServices
+ + Code Book List Page (HTML + JSTL)
+
+ + Book List Page Design 
+ ![Book List Page Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Book%20List%20Page%20Design.png)<br/>
+ + Sequence Diagram: List Book<br/>
+ ![Sequence Diagram: List Book](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/List%20Book%20Sequence%20Diagram.png)<br/>
+
