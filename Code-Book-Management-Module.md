@@ -63,4 +63,18 @@ Task List:
  + Code form validation
  + Code on the server side to save a book
 
-### Implement Edit and Delete Book feature ###
+### Implement Edit Book feature ###
+ + Create EditBookServlet Class
+ + Update Book Form Page (JSP)
+ + Create UpdateBookServlet
+ + Update BookServices Class
+
+ + Edit Book Form Design<br/>
+ ![Edit Book Form Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Edit%20%26%20Update%20Book/Edit%20Book%20Form%20Design.png)<br/>
+ + Update Book Activity Diagram<br/>
+ ![Update Book Activity Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Edit%20%26%20Update%20Book/Update%20Book%20Activity%20Diagram.png)<br/>
+ + Edit Book Sequence Diagram<br/>
+ ![Edit Book Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Edit%20%26%20Update%20Book/Edit%20Book%20Sequence%20Diagram.png)<br/>
+ + Update Book Sequence Diagram<br/>
+ ![Update Book Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Edit%20%26%20Update%20Book/Update%20Book%20Sequence%20Diagram.png)<br/>
+
