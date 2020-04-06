@@ -58,3 +58,9 @@ Task List:
  ![Sequence Diagram: Create Book](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Create%20Book%20Sequence%20Diagram.png)<br/>
 
  + [How to use date picker](https://jqueryui.com/datepicker/)
+
+ + Implement book thumbnail image
+ + Code form validation
+ + Code on the server side to save a book
+
+### Implement Edit and Delete Book feature ###
