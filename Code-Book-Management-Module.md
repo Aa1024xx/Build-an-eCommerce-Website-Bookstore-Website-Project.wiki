@@ -78,3 +78,15 @@ Task List:
  + Update Book Sequence Diagram<br/>
  ![Update Book Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Edit%20%26%20Update%20Book/Update%20Book%20Sequence%20Diagram.png)<br/>
 
+<pre name="code">
+  @MultipartConfig(
+		fileSizeThreshold = 1024 * 10, // 10 kB
+		maxFileSize = 1024 * 300, // 300 kB
+		maxRequestSize = 1024 * 1024 // 1 MB
+  )
+   
+  book_form.jsp
+  enctype="multipart/form-data"
+</pre>
+
+
