@@ -123,3 +123,8 @@ Task List:
  + Create ViewBooksByCategoryServlet Class
  + Update BookServices Class
  + Code List Books by Category Page (JSP)
+
+### Implement List Books in Home Page ###
+ + Implement listNewBooks() method in BookDAO + Write Unit test
+ + Update HomeServlet
+ + Update Home Page (index.jsp)
