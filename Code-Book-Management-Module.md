@@ -89,4 +89,17 @@ Task List:
   enctype="multipart/form-data"
 </pre>
 
+### Implement Delete Book feature ###
+ + Show Delete Confirmation Dialog
+ + Create DeleteBookServlet 
+ + Update BookServices Class
+ + *Code OrderDAO Class*
+ + *Code ReviewDAO Class*
+
+ + Delete Book Confirmation Dialog
+ ![Delete Book Confirmation Dialog](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Edit%20%26%20Update%20Book/Delete%20Book%20Confirmation%20Dialog.png)<br/>
+ + Activity Diagram: Delete Book
+ ![Activity Diagram: Delete Book](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Edit%20%26%20Update%20Book/Delete%20Book%20Activity%20Diagram.png)<br/>
+ + Sequence Diagram: Delete Book
+ ![Sequence Diagram: Delete Book](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Edit%20%26%20Update%20Book/Delete%20Book%20Sequence%20Diagram.png)<br/>
 
