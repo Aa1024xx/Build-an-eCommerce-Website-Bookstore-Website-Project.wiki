@@ -103,8 +103,7 @@ Task List:
  + Sequence Diagram: Delete Book
  ![Sequence Diagram: Delete Book](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/Edit%20%26%20Update%20Book/Delete%20Book%20Sequence%20Diagram.png)<br/>
 
-### Implement List Books in Category Feature ###
-#### Understand List Books Feature in Front-End ####
+### Understand List Books Feature in Front-End ###
  + List Books by Category
  + List Books in Home Page:
         - New Books - Most recently published books
@@ -118,3 +117,9 @@ Task List:
  ![List Books in Category Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/List%20Books%20in%20Category%20Feature/List%20Books%20in%20Category%20Design.png)<br/>
  + Book in a Listing Page
  ![Book in a Listing Page](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/book%20management/List%20Books%20in%20Category%20Feature/Book%20in%20Listing%20Page%20Design.png)<br/>
+
+### Implement List Books in Category Feature ###
+ + Code listByCategory() method in BookDAO Class
+ + Create ViewBooksByCategoryServlet Class
+ + Update BookServices Class
+ + Code List Books by Category Page (JSP)
