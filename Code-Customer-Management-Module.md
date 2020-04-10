@@ -25,3 +25,16 @@ Task List:<br/>
 + Code CustomerServices
 + Code Customer List Page (HTML + JSTL)
 
+#### Create Customer Feature ####
++ Code Customer Form Page (JSP)
++ Validate Form's Input (jQuery)
++ Code CreateCustomerServlet Class
++ Update CustomerServices Class
+
++ New Customer Form Design
+![New Customer Form Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/New%20Customer%20Form%20Design.png)<br/>
++ Activity Diagram: Create Customer 
+![Activity Diagram: Create Customer](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Create%20Customer%20Activity%20Diagram.png)<br/>
++ Sequence Diagram: Create Customer
+![Sequence Diagram: Create Customer](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Create%20Customer%20Sequence%20Diagram.png)<br/>
+
