@@ -64,3 +64,13 @@ Task List:<br/>
 ![Activity Diagram: Delete Customer](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Delete%20Customer%20Activity%20Diagram.png)<br/>
 + Sequence Diagram: Delete Customer
 ![Sequence Diagram: Delete Customer](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Delete%20Customer%20Sequence%20Diagram.png)<br/>
+
+
++ Customer Registration Form
+![Customer Registration Form](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Registeration%20Form.png)<br/>
++ Activity Diagram: Customer Registration
+![Activity Diagram: Customer Registration](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Registration%20Activity%20Diagram.png)<br/>
++ Customer Front End Class Diagram
+![Customer Front End Class Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Front%20End%20Class%20Diagram.png)<br/>
++ Sequence Diagram: Customer Registration 
+![Sequence Diagram: Customer Registration](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Registeration%20Sequence%20Diagram.png)<br/>
