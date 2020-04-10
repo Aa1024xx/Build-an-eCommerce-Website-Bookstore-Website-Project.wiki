@@ -38,3 +38,29 @@ Task List:<br/>
 + Sequence Diagram: Create Customer
 ![Sequence Diagram: Create Customer](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Create%20Customer%20Sequence%20Diagram.png)<br/>
 
+#### Implement Edit Customer Feature ####
++ Create EditCustomerServlet Class
++ Update Customer Form Page (JSP)
++ Create UpdateCustomerServlet
++ Update CustomerServices Class
+
++ Edit Customer Form Design
+![Edit Customer Form Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Edit%20Customer%20Form%20Design.png)<br/>
++ Activity Diagram: Update Customer 
+![Activity Diagram: Update Customer](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Update%20CustomerActivity%20Diagram.png)<br>
++ Sequence Diagram: Edit Customer
+![Sequence Diagram: Edit Customer](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Edit%20Customer%20Sequence%20Diagram.png)<br/>
++ Sequence Diagram: Update Customer
+![Sequence Diagram: Update Customer](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Update%20Customer%20Sequence%20Diagram.png)<br/>
+
+#### Implement Delete Customer Feature ####
++ Show Delete Confirmation Dialog
++ Create DeleteCustomerServlet
++ Update CustomerServices Class
+
++ Delete Customer Confirmation Dialog
+![Delete Customer Confirmation Dialog](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Delete%20Customer%20Confirmation%20Dialog.png)<br/>
++ Activity Diagram: Delete Customer 
+![Activity Diagram: Delete Customer](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Delete%20Customer%20Activity%20Diagram.png)<br/>
++ Sequence Diagram: Delete Customer
+![Sequence Diagram: Delete Customer](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Delete%20Customer%20Sequence%20Diagram.png)<br/>
