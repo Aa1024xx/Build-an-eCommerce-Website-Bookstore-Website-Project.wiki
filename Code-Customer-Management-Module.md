@@ -19,3 +19,9 @@ Task List:<br/>
 + List Customers Sequence Diagram
 ![List Customers Sequence Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/List%20Customers%20Sequence%20Diagram.png)<br/>
 
+
+#### Implement List Customer feature ####
++ Code ListCustomerServlet
++ Code CustomerServices
++ Code Customer List Page (HTML + JSTL)
+
