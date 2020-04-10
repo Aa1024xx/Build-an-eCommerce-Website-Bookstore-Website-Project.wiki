@@ -65,6 +65,13 @@ Task List:<br/>
 + Sequence Diagram: Delete Customer
 ![Sequence Diagram: Delete Customer](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Delete%20Customer%20Sequence%20Diagram.png)<br/>
 
+### Implement Customer Registration Feature ###
+Task List:
++ Create ShowCustomerRegisterFormServlet
++ Code Customer Registration Form
++ Create RegisterCustomerServlet
++ Update CustomerServices Class
++ Create Message Page (JSP)
 
 + Customer Registration Form
 ![Customer Registration Form](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Registeration%20Form.png)<br/>
@@ -74,3 +81,24 @@ Task List:<br/>
 ![Customer Front End Class Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Front%20End%20Class%20Diagram.png)<br/>
 + Sequence Diagram: Customer Registration 
 ![Sequence Diagram: Customer Registration](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Registeration%20Sequence%20Diagram.png)<br/>
+
+### Implement Authentication for Customer ###
+Task List:
++ Code Customer Login Form
++ Code CustomerLoginServlet
++ Code CustomerLogoutServlet
++ Code CustomerLoginFilter
+
++ Customer Login Form Design
+![Customer Login Form Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Login%20Form%20Design.png)<br/>
++ Customer Menu Design
+![Customer Menu Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Menu%20Design.png)<br/>
++ Activity Diagram: Customer Login
+![Activity Diagram: Customer Login](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Login%20Activity%20Diagram.png)<br/>
++ Customer Authentication Class Diagram
+![Customer Authentication Class Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Authentication%20Class%20Diagram.png)<br/>
++ Sequence Diagram: Customer Login
+![Sequence Diagram: Customer Login](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Login%20Sequence%20Diagram.png)<br/>
++ Activity Diagram: Customer Logout
+![Activity Diagram: Customer Logout](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Logout%20Activity%20Diagram.png)<br/>
+
