@@ -102,3 +102,21 @@ Task List:
 + Activity Diagram: Customer Logout
 ![Activity Diagram: Customer Logout](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Logout%20Activity%20Diagram.png)<br/>
 
+### Implement Update Customer Profile Feature ###
+Task List:
++ Code Customer Profile Page
++ Create EditCustomerProfileServlet
++ Code Edit Customer Profile Page
++ Create UpdateCustomerProfileServlet
++ Update CustomerServices class
+
++ Customer Profile Management Use Case 
+![Customer Profile Management Use Case](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Profile%20Management%20Use%20Case.png)<br/>
++ Customer Profile Page Design
+![Customer Profile Page Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Profile%20Page%20Design.png)<br/>
++ Customer Profile Edit Form Design
+![Customer Profile Edit Form Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Customer%20Profile%20Edit%20Form%20Design.png)<br/>
++ Activity Diagram: Update Customer Profile
+![Activity Diagram: Update Customer Profile](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Update%20Customer%20Profile%20Activity%20Diagram.png)<br/>
++ Sequence Diagram: Update Customer Profile
+![Sequence Diagram: Update Customer Profile](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20module/Update%20Customer%20Profile%20Sequence%20Diagram.png)<br/>
