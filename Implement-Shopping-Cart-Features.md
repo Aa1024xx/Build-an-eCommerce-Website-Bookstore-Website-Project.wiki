@@ -1,5 +1,10 @@
 ## Implement Shopping Cart Features ##
-
+Task List:
++ Code ShoppingCart Class + Unit Tests
++ Implement Add Book to Cart function
++ Implement Remove Book from Cart function
++ Implement Update Book in Cart function
++ Implement Clear Cart function
 
 + Shopping Cart Use Case Diagram<br/>
 ![Shopping Cart Use Case Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/shopping%20cart/Shopping%20Cart%20Use%20Case%20Diagram.png)<br/>
