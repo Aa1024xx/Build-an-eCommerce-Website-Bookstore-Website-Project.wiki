@@ -24,3 +24,5 @@ Task List:
 
 + Read-Only Review Form Design
 ![Read-Only Review Form Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/customer%20write%20review/Read-Only%20Review%20Form%20Design.png)<br/>
+
+[jQuery Rateyo](https://rateyo.fundoocode.ninja/)<br/>
