@@ -1,5 +1,9 @@
 ## Implement Place Order Feature ##
-
++ Create CheckOutServlet
++ Code Check Out Page
++ Create PlaceOrderServlet
++ Update OrderServices
++ Update CustomerLoginFilter
 
 + Place Order Use Case Diagram <br/>
 ![Place Order Use Case Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/place%20order%20feature/Place%20Order%20Use%20Case%20Diagram.png)<br/>
