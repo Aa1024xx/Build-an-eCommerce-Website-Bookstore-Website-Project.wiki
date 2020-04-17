@@ -10,9 +10,9 @@
 
 + Order Management Class Diagram 
 ![Order Management Class Diagram](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/order%20management%20module-part2/Order%20Management%20Class%20Diagram.png)<br/>
-
 + Activity Diagram: Update Order <br/>
 ![Activity Diagram: Update Order](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/order%20management%20module-part2/Update%20Order%20Activity%20Diagram.png)<br/>
+
 + Edit Order Form Design <br/>
 ![Edit Order Form Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/order%20management%20module-part2/Edit%20Order%20Form%20Design.png)<br/>
 + Sequence Diagram: Edit Order <br/>
