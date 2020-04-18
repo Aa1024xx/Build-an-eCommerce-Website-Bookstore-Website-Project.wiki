@@ -1,10 +1,10 @@
 ## Complete Website Home Page (Front-End) ##
 + Best-Selling Books:
-      - Books are sold the most
-      - -> Books have the biggest number of copies (quantity) - reflected in order details
+     - Books are sold the most
+     - -> Books have the biggest number of copies (quantity) - reflected in order details
 + Most-Favored Books:
-      - Books have average rating >= 4.0
-      - Books have the most number of reviews
+     - Books have average rating >= 4.0
+     - Books have the most number of reviews
 
 <br/>
 
