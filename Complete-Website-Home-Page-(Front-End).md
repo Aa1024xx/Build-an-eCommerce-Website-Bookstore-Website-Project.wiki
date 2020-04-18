@@ -6,6 +6,13 @@
       - Books have average rating >= 4.0
       - Books have the most number of reviews
 
+<br/>
++ Task List:
+    - Update OrderDAO class with Unit Tests
+    - Update ReviewDAO class with Unit Tests
+    - Update HomeServlet class
+    - Update Index JSP
+
 + Website Home Page Design <br/>
 ![Website Home Page Design](https://github.com/Aa1024xx/Build-an-eCommerce-Website-Bookstore-Website-Project/blob/master/images/Webbsite%20Home%20Page(Front-End)/Website%20Home%20Page%20Design.png)<br/>
 + Activity Diagram: List Books in Home Page <br/>
